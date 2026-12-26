@@ -5,21 +5,21 @@ class Octo < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Octo-sh/Octo-CLI/releases/download/v2.0.0/octo_v2.0.0_darwin_arm64.tar.gz"
-      sha256 "b5ec203e4bf1539d14754e6df85eb208cacef7c88444f9858bd6f990c9e0e7fd"
+      url "https://github.com/Octo-sh/Octo-CLI/releases/download/v2.0.1/octo_v2.0.1_darwin_arm64.tar.gz"
+      sha256 "776a389d63e2a11de985df46034d1bebb074caaf948996972bb7e1784cff6baa"
     else
-      url "https://github.com/Octo-sh/Octo-CLI/releases/download/v2.0.0/octo_v2.0.0_darwin_amd64.tar.gz"
-      sha256 "0bb79920f69184ac7808c30981d02788e87c291b7603440c5b76708e26bf9514"
+      url "https://github.com/Octo-sh/Octo-CLI/releases/download/v2.0.1/octo_v2.0.1_darwin_amd64.tar.gz"
+      sha256 "c1311f264726a9bfa4d5c5ee2d4ff0b1e866cfb6c5f381699f1d6e78680aed8d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Octo-sh/Octo-CLI/releases/download/v2.0.0/octo_v2.0.0_linux_arm64.tar.gz"
-      sha256 "8803f6fdc76f7e8804a0fbade90cbf613c5c5e5d4825ed1335eeb001811af1da"
+      url "https://github.com/Octo-sh/Octo-CLI/releases/download/v2.0.1/octo_v2.0.1_linux_arm64.tar.gz"
+      sha256 "27f0c7d176dad98cc5912699f4786d7491ec8b305c9f7b5320d2194261f19732"
     else
-      url "https://github.com/Octo-sh/Octo-CLI/releases/download/v2.0.0/octo_v2.0.0_linux_amd64.tar.gz"
-      sha256 "363133c6722b303199fb057924e56560fe7c35f5223704efc54e5e50dfd1074b"
+      url "https://github.com/Octo-sh/Octo-CLI/releases/download/v2.0.1/octo_v2.0.1_linux_amd64.tar.gz"
+      sha256 "513e008cbab9ff55b43f0234623b66d19185444b860c325e424535a57c6220fd"
     end
   end
 
